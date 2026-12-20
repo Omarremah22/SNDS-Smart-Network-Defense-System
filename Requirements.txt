@@ -1,0 +1,26 @@
+﻿# SNDS - Smart Network Defense System
+# Exact versions from the working venv (model.pkl was saved with scikit-learn 1.9.1,
+# so keep this version or the model may not load).
+#
+# Install:  python -m venv venv
+#           venv\Scripts\python.exe -m pip install -r Requirements.txt
+#
+# Also needed on Windows (not pip packages):
+#   - Npcap      (packet capture driver)  https://npcap.com
+#   - Wireshark  (tshark is used by pyshark for TCP / HTTP2 streams)
+
+# --- needed to run SNDS.py ---
+scapy==2.4.5
+FreeSimpleGUI==5.3.0.post1
+pyshark==0.4.5
+numpy==2.4.6
+scikit-learn==1.9.1
+
+# --- only needed to re-train the model in ML_Model.ipynb ---
+pandas
+matplotlib
+seaborn
+
+# --- only needed to build SNDS.exe (build_exe.bat) and redraw the logo (make_logo.py) ---
+pyinstaller
+pillow

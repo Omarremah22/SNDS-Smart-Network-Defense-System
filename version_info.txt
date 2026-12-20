@@ -1,0 +1,30 @@
+# Details shown in SNDS.exe -> right-click -> Properties -> Details
+# (used by build_exe.bat)
+VSVersionInfo(
+  ffi=FixedFileInfo(
+    filevers=(1, 0, 0, 0),
+    prodvers=(1, 0, 0, 0),
+    mask=0x3f,
+    flags=0x0,
+    OS=0x40004,
+    fileType=0x1,
+    subtype=0x0,
+    date=(0, 0)
+  ),
+  kids=[
+    StringFileInfo([
+      StringTable('040904B0', [
+        StringStruct('CompanyName', 'Arab Open University (AOU)'),
+        StringStruct('FileDescription', 'SNDS - Smart Network Defense System'),
+        StringStruct('FileVersion', '1.0.0'),
+        StringStruct('InternalName', 'SNDS'),
+        StringStruct('LegalCopyright', '© 2026 Omar Ramah. All rights reserved.'),
+        StringStruct('OriginalFilename', 'SNDS.exe'),
+        StringStruct('ProductName', 'SNDS - Smart Network Defense System (Graduation Project by Omar Ramah)'),
+        StringStruct('ProductVersion', '1.0.0'),
+        StringStruct('Comments', 'Graduation Project - Omar Ramah - Arab Open University (AOU)')
+      ])
+    ]),
+    VarFileInfo([VarStruct('Translation', [1033, 1200])])
+  ]
+)

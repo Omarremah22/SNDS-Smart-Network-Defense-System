@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+logs/
+savedpcap/
+temp/
+fi.csv
+_build/
+dist/
+SNDS_exe/
+*.zip
