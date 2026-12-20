@@ -19,8 +19,9 @@ the traffic that reaches the host.
 
 ## How to run
 
-Ready program: download SNDS_App.zip from Releases, extract it and run
-SNDS.exe as Administrator. Npcap must be installed.
+Ready program: download SNDS_App.zip from the v1.0 release, extract it and
+run SNDS.exe as Administrator. Npcap must be installed.
+https://github.com/Omarremah22/SNDS-Smart-Network-Defense-System/releases/tag/v1.0
 
 From source:
 
